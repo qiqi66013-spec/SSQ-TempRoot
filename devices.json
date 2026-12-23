@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated": "2026-12-23",
+  "note": "SSQ临时root 机型库。真实提权包请把 zip 放到 packages/，再在 devices 里按机型添加条目（url 可写相对路径）。",
+  "devices": [
+    {
+      "id": "demo-pipeline",
+      "brand": "SSQ",
+      "model": "流程演示包（不含提权）",
+      "models": [],
+      "android": "all",
+      "kernel": "all",
+      "vuln": "demo",
+      "size": 432,
+      "sha256": "2600e07a86ae37474c7132a733a262205be671fac5d8c215f017efa278393b64",
+      "url": "packages/demo.zip",
+      "entry": "run.sh",
+      "check": "",
+      "rootable": true
+    }
+  ]
+}
